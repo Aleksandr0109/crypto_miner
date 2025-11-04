@@ -1,0 +1,13 @@
+aiogram==3.13.1
+aioschedule
+aiomysql
+sqlalchemy[asyncio]
+python-dotenv
+telethon
+fastapi
+uvicorn[standard]
+tonsdk
+qrcode[pil]
+aiohttp
+rich
+cryptography
